@@ -1,6 +1,12 @@
 
 import { supabase } from "./supabase.js";
 import "./admin.css";
+import { inject } from '@vercel/analytics';
+
+// ==========================================
+// VERCEL WEB ANALYTICS
+// ==========================================
+inject();
 
 // ==========================================
 // ELEMENTS

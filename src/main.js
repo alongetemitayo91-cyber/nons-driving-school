@@ -1,5 +1,11 @@
 import "./style.css";
 import { supabase } from "./supabase.js";
+import { inject } from '@vercel/analytics';
+
+// ==========================================
+// VERCEL WEB ANALYTICS
+// ==========================================
+inject();
 
 // ==========================================
 // MOBILE NAVIGATION
